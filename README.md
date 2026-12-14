@@ -28,7 +28,3 @@ Mahasiswa D4 Rekayasa Perangkat Lunak di Politeknik Negeri Indramayu yang sehari
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=Azmi-Student&theme=tokyonight&hide_border=true&background=0D1117" />
 </p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Azmi-Student&bg_color=0D1117&color=7AA2F7&line=38BDF8&point=FFFFFF&area=true&hide_border=true" />
-</p>
