@@ -2,10 +2,8 @@
 
 Mahasiswa D4 Rekayasa Perangkat Lunak di Politeknik Negeri Indramayu yang sehari-hari ngulik pengembangan web *fullstack*, kontainerisasi server, dan otomasi alur kerja.
 
-Saat ini banyak mengerjakan sistem berbasis **Laravel**, **Next.js**, dan **Python**—mulai dari platform persiapan ujian (*try out* UTBK), layanan *self-healing* kontainer, sampai integrasi bot WhatsApp & Telegram otomatis.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhamad-azmi-453658370/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://azmi-student.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://azmi-student.github.io/Portfolio)
 
 ---
 
