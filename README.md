@@ -20,6 +20,6 @@ Mahasiswa D4 Rekayasa Perangkat Lunak yang fokus membangun aplikasi web *fullsta
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Azmi-Student&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azmi-Student&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Azmi-Student&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azmi-Student&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
 </div>
