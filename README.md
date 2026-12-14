@@ -5,7 +5,7 @@ Mahasiswa D4 Rekayasa Perangkat Lunak di Politeknik Negeri Indramayu yang sehari
 Saat ini banyak mengerjakan sistem berbasis **Laravel**, **Next.js**, dan **Python**—mulai dari platform persiapan ujian (*try out* UTBK), layanan *self-healing* kontainer, sampai integrasi bot WhatsApp & Telegram otomatis.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhamad-azmi-453658370/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://azmi-student.github.io/Portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://azmi-student.github.io/Portfolio/)
 
 ---
 
@@ -23,10 +23,14 @@ Saat ini banyak mengerjakan sistem berbasis **Laravel**, **Next.js**, dan **Pyth
 #### GitHub Activity
 
 <p align="left">
-  <img height="145em" src="https://github-readme-stats.vercel.app/api?username=Azmi-Student&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="145em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azmi-Student&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="135em" src="https://github-readme-stats.vercel.app/api?username=Azmi-Student&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="135em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azmi-Student&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </p>
 
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=Azmi-Student&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Azmi-Student&bg_color=0D1117&color=7AA2F7&line=38BDF8&point=FFFFFF&area=true&hide_border=true" />
 </p>
