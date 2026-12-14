@@ -15,11 +15,18 @@ Saat ini banyak mengerjakan sistem berbasis **Laravel**, **Next.js**, dan **Pyth
   <img src="https://skillicons.dev/icons?i=laravel,nextjs,react,ts,tailwind,nodejs,python,mysql,postgres,prisma,redis,docker,nginx,git,github&perline=8" />
 </p>
 
+- **Frontend & Backend:** Laravel, Next.js, React, TypeScript, Tailwind CSS, Node.js, Python
+- **Database & Infra:** MySQL, PostgreSQL, Prisma, Redis, Docker, Nginx
+
 ---
 
-#### GitHub Stats
+#### GitHub Activity
 
 <p align="left">
-  <img height="145em" src="https://github-readme-stats.vercel.app/api?username=Azmi-Student&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="145em" src="https://github-readme-stats.vercel.app/api?username=Azmi-Student&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
   <img height="145em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azmi-Student&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=Azmi-Student&theme=tokyonight&hide_border=true&background=0D1117" />
 </p>
